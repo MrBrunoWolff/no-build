@@ -16,18 +16,17 @@
   "scripts": {
     "start": "bun src/server.ts",
     "dev": "bun --hot src/server.ts",
-    "check": "tsc --noEmit",
+    "check": "bun check --no-script",
     "audit": "bun audit --audit-level=high",
     "check:ci": "node scripts/quality.mjs",
     "check:code": "node scripts/quality.mjs code",
     "check:security": "node scripts/quality.mjs security"
   },
   "devDependencies": {
-    "@types/bun": "^1.5.0",
-    "typescript": "^7.1.2"
+    "@types/bun": "^1.5.0"
   },
   "engines": {
-    "bun": ">=1.4.0"
+    "bun": ">=1.5.0"
   },
   "packageManager": "bun@1.5.0"
 }

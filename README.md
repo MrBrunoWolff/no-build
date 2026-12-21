@@ -6,7 +6,7 @@ A web template that serves standard JavaScript modules directly from public/, wi
 
 ## Quick start
 
-Use Bun 1.4 or later for directory routes, with the version declared in [package.json](package.json) for development.
+Directory routes require Bun 1.4 or later. Use the Bun 1.5 version declared in [package.json](package.json) for development checks.
 
 ```sh
 git clone https://github.com/MrBrunoWolff/no-build.git
