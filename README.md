@@ -29,7 +29,7 @@ Open [localhost:3000](http://localhost:3000). Set `PORT` to use another port.
 | ------------------ | ----------------------------------------------- |
 | `bun run start`    | Run the server                                  |
 | `bun run dev`      | Run the server with hot reloading               |
-| `bun run check`    | Type-check without emitting files               |
+| `bun run check`    | Check types, lint and Knip                      |
 | `bun run audit`    | Audit dependencies                              |
 | `bun run check:ci` | Run the complete repository validation contract |
 

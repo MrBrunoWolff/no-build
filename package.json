@@ -16,17 +16,25 @@
   "scripts": {
     "start": "bun src/server.ts",
     "dev": "bun --hot src/server.ts",
-    "check": "bun check --no-script",
+    "check": "bun check --no-script && bun run lint && bun run knip",
     "audit": "bun audit --audit-level=high",
     "check:ci": "node scripts/quality.mjs",
     "check:code": "node scripts/quality.mjs code",
-    "check:security": "node scripts/quality.mjs security"
+    "check:security": "node scripts/quality.mjs security",
+    "lint": "bun lint --no-script --type-aware --deny-warnings src public scripts",
+    "knip": "knip --treat-config-hints-as-errors"
   },
   "devDependencies": {
-    "@types/bun": "^1.5.0"
+    "@types/bun": "^1.5.0",
+    "knip": "6.57.0"
   },
   "engines": {
     "bun": ">=1.5.0"
   },
-  "packageManager": "bun@1.5.0"
+  "packageManager": "bun@1.5.0",
+  "knip": {
+    "entry": [
+      "public/main.js"
+    ]
+  }
 }
